@@ -53,6 +53,6 @@ SUPABASE_SERVICE_ROLE_KEY="<service-role-key>"
 
 The application will automatically switch over to using the cloud Postgres
 database; the schema is expected to match the frontend types (see
-`supabase/migrations/0001_init.sql`).
+`supabase/migrations/20261229174700_baseline.sql`).
 
 Schema tables include `reports`, `validations`, `user_roles`, etc.
